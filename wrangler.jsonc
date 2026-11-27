@@ -2,7 +2,7 @@
   // Cloudflare: publish the website in the "public" folder.
   // "name" MUST be exactly the same as your Worker's name in Cloudflare
   // (Workers & Pages -> click your project -> the name at the top).
-  "name": "kidzinker-vote",
+  "name": "index",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./public"
